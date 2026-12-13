@@ -1,0 +1,62 @@
+Package: aether-desktop
+Architecture: all
+Version: 1.0.4
+Priority: optional
+Section: x11
+Source: aetheros
+Maintainer: Aether OS Builder <build@aether-os.local>
+Installed-Size: 1231
+Depends: aether-shell (= 1.0.4), aether-updater (= 1.0.4), adwaita-icon-theme, bluez, breeze-icon-theme, dolphin, fonts-inter, fonts-noto-core, fonts-noto-cjk, fonts-noto-ui-core, gir1.2-gtk-3.0, konsole, lightdm, lightdm-gtk-greeter, network-manager, pipewire, pipewire-pulse, polkitd, power-profiles-daemon, python3-gi, wireplumber, xdg-utils, xserver-xorg
+Filename: pool/main/aether-desktop_1.0.4_all.deb
+Size: 1206224
+MD5sum: e6dfa2ae656d8c67642dbb623edf5f8f
+SHA1: f865704e1c43de692c1b084c2cb67ac4bfe3bf71
+SHA256: 355f7814ec92d175fdb1199bc14cf899a2686cfd8724e46a3d1365fc7a63a8f6
+SHA512: 69242b69db596f1ac364514e7b5307df8455283f532fbf0bdf7ff3f4daf7f28684c92e573650f89c8ba8f43bb616007319f3bfeb6f916960c8b40056b0dfa624
+Description: AetherOS desktop (metapackage, theme and defaults)
+ Installs the complete AetherOS desktop and its look: the Aether colour
+ scheme for Qt and KDE applications, the Aether icons and wallpaper, the
+ login screen settings, terminal profile and the welcome guide.
+
+Package: aether-shell
+Architecture: amd64
+Version: 1.0.4
+Priority: optional
+Section: x11
+Source: aetheros
+Maintainer: Aether OS Builder <build@aether-os.local>
+Installed-Size: 1284
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libpolkit-qt6-1-1 (>= 0.200.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 11), libxcb-keysyms1 (>= 0.4.1), libxcb-xinput0 (>= 1.17.0), libxcb1, libxkbcommon0 (>= 0.5.0), dbus-x11, openbox, picom, qml6-module-qt-labs-folderlistmodel, qml6-module-qtqml-workerscript, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qt6-svg-plugins, qt6ct, x11-xkb-utils, x11-xserver-utils, xinput
+Filename: pool/main/aether-shell_1.0.4_amd64.deb
+Size: 442440
+MD5sum: 76a22286df838c4d306acb8e912fac90
+SHA1: 312b632936b53a4168f4c15acf6a3c43e0a37f8b
+SHA256: 7feeb95203c0f72923048813f5e8e0dcca8504d3e506cb32f821a34dee7df187
+SHA512: 4f8913e11a2b0cc475d52248e304d610147b3a0ac35c3f16c69778b0cd5743e99b200667569b86ffcfceb09077499236f69d6d7d5497bf88a13d2440aca56d7d
+Description: Aether desktop shell
+ The AetherOS desktop: panel and dock, launcher, notifications, system tray,
+ quick settings, Aether Settings, desktop and wallpaper, global shortcuts and
+ the administrator password prompt. Runs with Openbox as window manager and
+ picom as compositor; aether-session starts all three.
+
+Package: aether-updater
+Architecture: all
+Version: 1.0.4
+Priority: optional
+Section: x11
+Source: aetheros
+Maintainer: Aether OS Builder <build@aether-os.local>
+Installed-Size: 48
+Depends: apt, polkitd, python3, systemd
+Filename: pool/main/aether-updater_1.0.4_all.deb
+Size: 8044
+MD5sum: 5d6994c6337d4ec68b8fd86d50ce3867
+SHA1: 6bb5f2fa1dfd1bcaee9c70dae8e8b971f58f7262
+SHA256: a4d3c2e08afd899bfc6f799cfedb9cf3d6096645cb9c5114fec3ee2d90c3609d
+SHA512: 4081a67a78ac4a1a673cea868848ec6355a116d846df74cff6c310cce46f5295eedf58fc32c5cedd0cab34c9b57067be23efa23183e27524eebddbd3dccc6639
+Description: automatic updates for AetherOS
+ Adds the signed AetherOS package repository and keeps the system up to date:
+ a systemd timer checks for updates every few hours and installs them (Debian
+ security fixes, point releases and new AetherOS versions). Aether Settings
+ shows the progress and asks for a restart when one is needed.
+
