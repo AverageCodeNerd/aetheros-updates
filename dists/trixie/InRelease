@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: trixie
+Components: main
+Date: Mon, 14 Dec 2026 16:43:21 +0000
+Description: AetherOS packages
+Label: AetherOS
+Origin: AetherOS
+Suite: trixie
+MD5Sum:
+ b068f3d5d00810e9690abb282bde9569             3628 main/binary-amd64/Packages
+ 8c0e3b8cd062bc2c0c9128266186886f             1735 main/binary-amd64/Packages.gz
+SHA1:
+ 63f9a30c1606278225b23701fe799f042d4993cb             3628 main/binary-amd64/Packages
+ 4fffded46e07683eeaf793b595c0b12b33a6e8c0             1735 main/binary-amd64/Packages.gz
+SHA256:
+ e43bb5c52aa2f5af565e8f888498ff03a4207d5c176e7b11cd56b4136a048943             3628 main/binary-amd64/Packages
+ d4bf73c59ab34e1fa01584fe1618e469b0bf24baafb7cfbbe179b1da5988c6a8             1735 main/binary-amd64/Packages.gz
+SHA512:
+ 22708fad1b16ec8a455a0896dd5f24966dc545e7d62edadcd5338ed820c6e2253643a2aa22d6ed1bc0e01959f6a51c8303490b400a2040bf627c79732da24969             3628 main/binary-amd64/Packages
+ 90e6b0752db7a4bd4b1af3844ce744f8e3c767968c3ccdbdf906b7017a5685ea6ce50f25cb25cf332c7964357277dc972a79f8710033da7f9567925fe4f8d756             1735 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQS7JIj6rarPEwH2WTxy1vW/v+1ZOQUCayAcqQAKCRBy1vW/v+1Z
+ObaZAQDrVG92nfa1gOT2odP4vt97emxseyvSZpHUWoBh5UIH/gD9E7m+lj5QodgY
+32/19iHFBARnDNx5pFir/DbO85zmPQ8=
+=DSc1
+-----END PGP SIGNATURE-----
