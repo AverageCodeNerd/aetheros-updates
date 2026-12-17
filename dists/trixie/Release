@@ -1,0 +1,20 @@
+Architectures: amd64
+Codename: trixie
+Components: main
+Date: Thu, 17 Dec 2026 05:21:28 +0000
+Description: AetherOS packages
+Label: AetherOS
+Origin: AetherOS
+Suite: trixie
+MD5Sum:
+ 48105c3c4f53a952e6d5bc3a2df310fc             3654 main/binary-amd64/Packages
+ 91dc958410415307afdeeff87ddffe41             1750 main/binary-amd64/Packages.gz
+SHA1:
+ 4995be346a7eb822b890791256ef95cea09684f6             3654 main/binary-amd64/Packages
+ 9f0ac97294f761263a2ed39a6d946d470d250a7f             1750 main/binary-amd64/Packages.gz
+SHA256:
+ 0c3483e3be55f2b817f428ebc852aac89a2d9d277ef3eabc265395389b8f8413             3654 main/binary-amd64/Packages
+ f472bcc9b63cfe689ee82ddfb6cb9b03a4be6a12fa93f6e54102842b4f2db6e5             1750 main/binary-amd64/Packages.gz
+SHA512:
+ 58ca0cd10d0e419967b2197c632ed50a1be87b2319e47e48dbceceabe4dc2d75ad991fc8143b645ca082ab07011f01c7aafbd93b30039c7c3a554ef3a72305f5             3654 main/binary-amd64/Packages
+ e91ff32bad57d0f07b7700d8c13b3e3c7c2f3112e04b0100886291dc9c35b3356d0efea1e3d9517b5fc38a638c0df11134a99d1bc90155ece9324c8764fd0125             1750 main/binary-amd64/Packages.gz
